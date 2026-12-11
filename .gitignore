@@ -1,0 +1,32 @@
+# API keys and secrets
+.env
+.env.*
+!.env.example
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# Virtual environments
+venv/
+.venv/
+env/
+
+# SQLite database
+*.db
+*.db-journal
+*.db-wal
+*.db-shm
+
+# IDE settings
+.vscode/
+.idea/
+
+# Windows files
+*.lnk
+Thumbs.db
+desktop.ini
+
+# Logs
+*.log

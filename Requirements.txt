@@ -1,0 +1,5 @@
+mcp[cli]
+flask
+pydantic
+python-dotenv
+openai
